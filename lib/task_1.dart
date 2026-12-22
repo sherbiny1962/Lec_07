@@ -1,7 +1,7 @@
 
 class BankAccount {
   String _accountHolder;
-  int _accountNumber;
+  final int _accountNumber;
   double _balance;
 
   new({
@@ -15,7 +15,7 @@ class BankAccount {
   String get accountHolder => _accountHolder;
 
   set accountHolder(String? name) {
-    if (name != null || name != "") {
+    if (name != null && name != "") {
       _accountHolder = name!;
     } else {
       print('account holder name cannot be empty');

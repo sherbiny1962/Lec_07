@@ -27,7 +27,7 @@ void main() {
   print("--------------------------------------------------------------------");
   
   print("task 02 :");
-  task02.Employee person = task02.Employee(name: 'mona', employee_id: 1236547, 
+  task02.Employee person = task02.Employee(name: 'mona', employeeId: 1236547, 
                                            salary: 85000, department: 'development');
   person.displayInfo();
   person.increaseSalary(44000.7);
@@ -47,5 +47,11 @@ void main() {
   myBird.eat();
   myBird.makeSound();
   print("--------------------------------------------------------------------");
+  
+  print("task 04:");
+
+
+  print("--------------------------------------------------------------------");
+
 
 }
