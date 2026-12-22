@@ -1,0 +1,45 @@
+
+class Employee {
+  final String _name;
+  final int _employee_id;
+  double _salary;
+  final String _department;
+
+  Employee({
+    required this._name, 
+    required this._employee_id, 
+    required this._salary, 
+    required this._department
+  });
+
+  String get getEmployeeName => _name;
+  int get getEmployeeId => _employee_id;
+  double get getEmployeeSalary => _salary;
+  String get getEmployeeDepartment => _department;
+
+  set setSalary(double? value) {
+    if (value != null || value !< 0) {
+      _salary = value;
+    } else {
+      print('input salary cannot be null or less than zero');
+    }
+  }
+
+  void displayInfo (){
+    print('''Emplyee Info :
+    name : $_name, 
+    ID : $_employee_id,
+    salary : $_salary,
+    department : $_department''');
+  }
+
+  void increaseSalary(double? value) {
+    if (value != null || value !< 0) {
+      _salary += value;
+    } else {
+      print('input salary cannot be null or less than zero');
+    }
+  }
+
+
+}

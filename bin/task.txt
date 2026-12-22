@@ -1,0 +1,94 @@
+
+Task 1: Bank Account
+Create a class called BankAccount.
+Requirements:
+    1. Create these private attributes:
+        ○ account_holder
+        ○ account_number
+        ○ balance
+    2. Create a constructor to initialize all attributes.
+    3. Create a getter for each attribute.
+    4. Create a setter for account_holder.
+    5. Create a method called deposit to add money to the balance.
+    6. Create a method called withdraw to withdraw money.
+    7. Do not allow withdrawals that exceed the current balance 
+        or deposit/withdrawal amounts that are zero or negative.
+-----------------------------------------------------------------------------------------------
+Task 2: Employee Management
+Create a class called Employee.
+Requirements:
+    1. Create these private attributes:
+        ○ name
+        ○ employee_id
+        ○ salary
+        ○ department
+    2. Create a constructor to initialize all attributes.
+    3. Create getters for all attributes.
+    4. Create a setter for salary.
+    5. Make sure the salary cannot be negative.
+    6. Create a method called display_info to display employee information.
+    7. Create a method called increase_salary to increase the employee's salary.
+-------------------------------------------------------------------------------------------------
+Task 3: Animal
+Create a parent class called Animal.
+Requirements:
+    1. Give the Animal class these attributes:
+        ○ name
+        ○ age
+    2. Create a constructor to initialize the attributes.
+    3. Create a method called eat() that prints "The animal is eating.".
+    4. Create a method called make_sound().
+    Now create three child classes (subClasses):
+        ● Dog
+        ● Cat
+        ● Bird
+    Each child class must inherit from Animal.
+    Additional requirements:
+    1. Each child class should have its own constructor.
+    2. Use the parent constructor where appropriate.
+    3. Override the make_sound() method: *SEARCH FOR THIS TOPIC (Override a metod )*
+        ○ Dog: "Woof Woof"
+        ○ Cat: "Meow"
+        ○ Bird: "Tweet Tweet"
+Test your classes: Create one object from each child class and call eat() and make_sound().
+-----------------------------------------------------------------------------------------------
+Task 4: Student Class
+Create a class called Student.
+Requirements:
+    1. Create these private attributes:
+        ○ name
+        ○ student_id
+        ○ grade
+    2. Create a constructor to initialize all attributes.
+    3. Create getters for all attributes.
+    4. Create setters for name and grade.
+    5. The grade must be between 0 and 100.
+    6. If someone tries to set a grade outside this range, 
+        display an error message and do not update the grade.
+    7. Create a method called display_details().
+Test your class: Create a student, change their name, 
+    update their grade, and try setting an invalid grade.
+------------------------------------------------------------------------------------------------
+Task 5: Employee
+Create a parent class called Employee.
+Parent class attributes:
+    ● name
+    ● employee_id
+    ● salary
+Create two child classes:
+1. Manager
+    ● Inherits from Employee.
+    ● Has an additional attribute called team_size.
+    ● Has a method called display_role() that prints "I am a Manager".
+2. Developer
+    ● Inherits from Employee.
+    ● Has an additional attribute called programming_language.
+    ● Has a method called display_role() that prints "I am a Developer".
+Additional requirements:
+    1. Use the parent constructor to initialize the common attributes.
+    2. Keep the salary attribute private.
+    3. Create a getter and setter for salary.
+    4. Override the display_role() method in both child classes. **(same search for override)
+Test your classes: Create one Manager and two Developers, 
+    then display their information and roles.
+------------------------------------------------------------------------------------------------
