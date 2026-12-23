@@ -13,7 +13,7 @@ class BankAccount {
   double get balance => _balance;
   int get accountNumber => _accountNumber;
   String get accountHolder => _accountHolder;
-
+  // -------------
   set accountHolder(String? name) {
     if (name != null && name != "") {
       _accountHolder = name!;
@@ -21,20 +21,21 @@ class BankAccount {
       print('account holder name cannot be empty');
     }
   }
-
+  // -------------
   dynamic deposit(double amount) {
-    if (amount >= 0) {
+    if (amount > 0) {
       _balance += amount;
     } else {
       print('deposit amount cannot be negative');
     }
   }
-
+  // -------------
   dynamic withdraw(double amount) {
-    if (amount >= 0) {
+    if (amount > 0 && amount <= _balance) {
       _balance -= amount;
     } else {
       print('withdrawal amount cannot be negative');
     }
   }
 }
+// ---------------------------------------------------------------------------------------------------

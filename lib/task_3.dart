@@ -1,16 +1,18 @@
+
+
 class Animal {
   String name;
   int age;
 
-  new({required this.name, required this.age});
+  Animal({required this.name, required this.age});
 
   void eat() {
-    print('The animal is eating');
+    print('The $name is eating');
   }
 
   void makeSound() {}
 }
-
+// ---------------------------------------------------------------
 class Dog extends Animal {
   new({required super.name, required super.age});
 
@@ -20,7 +22,7 @@ class Dog extends Animal {
     print('Woof Woof');
   }
 }
-
+// ---------------------------------------------------------------
 class Cat extends Animal {
   new({required super.name, required super.age});
 
@@ -30,7 +32,7 @@ class Cat extends Animal {
     print('Meow');
   }
 }
-
+// ---------------------------------------------------------------
 class Bird extends Animal {
   new({required super.name, required super.age});
   
@@ -40,3 +42,4 @@ class Bird extends Animal {
     print('Tweet Tweet');
   }
 }
+// ---------------------------------------------------------------
