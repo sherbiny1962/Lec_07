@@ -16,7 +16,7 @@ class BankAccount {
   // -------------
   set accountHolder(String? name) {
     if (name != null && name != "") {
-      _accountHolder = name!;
+      _accountHolder = name;
     } else {
       print('account holder name cannot be empty');
     }
